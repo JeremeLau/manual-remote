@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# 虚拟环境
+.venv/
+venv/
+env/
+ENV/
+
+# 打包产物 (PyInstaller)
+build/
+dist/
+*.spec
+*.manifest
+
+# 日志 / 调试输出
+*.log
+logs/
+
+# 测试 / 覆盖率 / 缓存
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 本地敏感 / 私有文件
+.env
+*.pem
+*.key
+
+# 协议文档（含公司内部信息，按需取消忽略）
+*.pdf
