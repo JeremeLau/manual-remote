@@ -17,7 +17,7 @@ REPLY_TIMEOUT_MS = 2000  # 发射后等待模组回复的超时时间
 class MainWindow(QMainWindow):
     def __init__(self):
         super().__init__()
-        self.setWindowTitle("Serial Tool")
+        self.setWindowTitle("Manual Remote V0.2")
         self.resize(980, 640)
 
         self.serial = SerialManager(self)
